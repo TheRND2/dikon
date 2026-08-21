@@ -1,0 +1,8 @@
+# DiKon patch MD5SUMS -- 2026-08-18 (v5i)
+# expected v5i: 32K 03a386608973e1c686d49d1ef0439410 / 64K 2d0d67cc221731332a82db06d4a3da2d
+
+7ba6978f61e21508ec75cc995737f133  patch/d150_dikon_v5i.ips
+b5a4c9a150409f90ce024d2bdc58161f  patch/d150_dikon_v5h.ips
+b386f7bc3b7409668f4c8d0f171d29f0  patch/d150_m7v5.ips
+faa791217086ea6bb827580111b0b820  patch/d150_m7v5t.ips
+f980aa4d89cd7add50d0dc3786892186  patch/apply_patch.py
