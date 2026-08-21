@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 TheRND2
+Copyright (c) 2026 RND2 Labs / TheRND2 (thernd2.com/diconix)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,31 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+====================================================================
+NOTICE — scope of this license (READ THIS)
+====================================================================
+
+This MIT license applies ONLY to the original work of RND2 Labs / TheRND2, namely:
+
+  * the IPS patches in patch/ (d150_m7v5.ips, d150_m7v5t.ips) — these contain
+    ONLY RND2 Labs' own bytes (the ~1.8 KB code blob and five small patch sites)
+    and the offsets where they belong. They contain NO Eastman Kodak code.
+  * apply_patch.py and the build scripts in tools/;
+  * the emulator/validation tooling and the bench .prn jobs;
+  * all documentation in this repository.
+
+It does NOT grant any rights in Eastman Kodak Company's firmware.
+
+  * You must supply your own legally-obtained stock Diconix 150 ROM dump (read
+    from a printer you own). The patch modifies firmware for hardware you own.
+
+  * The prebuilt images in firmware/ (d150_m7v5t_W27C512.bin,
+    d150_m7v5_W27C512.bin) are the FULL assembled ROM image. That image is
+    ~94.4% unmodified Eastman Kodak Company firmware and is therefore a
+    DERIVATIVE of Kodak's copyrighted work. RND2 Labs' contribution is ~5.56%
+    of the image. These files are provided for convenience only; redistributing
+    the full image is the user's own legal responsibility and is NOT licensed or
+    advised by RND2 Labs. The IPS patch is the recommended distribution form.
+
+This NOTICE is a statement of facts, not legal advice. See docs/10-legal.md.

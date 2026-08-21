@@ -1,0 +1,17 @@
+# DiKon repo MD5SUMS -- regenerated 2026-08-18 (v5i recommended; v5h known-good)
+
+03a386608973e1c686d49d1ef0439410  firmware/d150_dikon_v5i_32K.bin
+2d0d67cc221731332a82db06d4a3da2d  firmware/d150_dikon_v5i_64K_W27C512.bin
+2acd4a5674f6780a4800a8f9c743491a  firmware/d150_dikon_v5h_32K.bin
+1e6dd3469421a69eb1b74c37e9d65335  firmware/d150_dikon_v5h_64K_W27C512.bin
+fe9215abec1f8c4f4f407867302fa898  firmware/d150_m7v5_32K.bin
+2f2a10f449f522df2500effe616f5f67  firmware/d150_m7v5_64K_W27C512.bin
+7ba6978f61e21508ec75cc995737f133  patch/d150_dikon_v5i.ips
+b5a4c9a150409f90ce024d2bdc58161f  patch/d150_dikon_v5h.ips
+b386f7bc3b7409668f4c8d0f171d29f0  patch/d150_m7v5.ips
+faa791217086ea6bb827580111b0b820  patch/d150_m7v5t.ips
+f980aa4d89cd7add50d0dc3786892186  patch/apply_patch.py
+e888dcb5444bba22aaedfbdff51ea272  tools/build_m7dikon_v5i.py
+32fbae0775bd37b23fb6a74890979e77  tools/build_m7dikon_v5h.py
+543839332dd18ad238f7fafb90f480fd  tools/build_m7v5.py
+11be79399daa8e6b4aaed68799fd70d9  tools/build_m7v5t.py

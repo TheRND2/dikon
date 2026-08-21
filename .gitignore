@@ -1,0 +1,36 @@
+# ---- Build artifacts / generated ROM images ----
+# The recommended distribution form is the IPS patch; assembled full images are
+# derivative of Kodak firmware (see LICENSE / docs/10-legal.md). Don't commit
+# locally-built ROMs. (The two curated images under firmware/ are force-added.)
+out/
+build/
+*.bin
+!firmware/*.bin
+# your own stock dump should never be committed
+diconix-150-rom.bin
+*stock*.bin
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ---- Native / emulator build ----
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+dico_audit2
+dico_audit2_*
+
+# ---- Editor / OS cruft ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
