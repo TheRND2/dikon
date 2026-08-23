@@ -285,9 +285,17 @@ Shares v3d's leading-CR wedge. Chip image `fbec47eb…`.
 | **M0** | HW 2026-07-15 | Boot/burn pipeline: wrap head-load + feed as callable subs, no behavior change. Proves the toolchain. |
 
 ## Chip lineage / burn advice
-- **BURN:** `d150_dikon_v5f_64K_W27C512.bin` (**DiKon v5f — recommended**) or
-  `d150_m7v5_64K_W27C512.bin` (v5, stock test page). v5t/v5u are superseded by v5f.
-- **Fallbacks:** v4b `e2c4429c…` · v4a `151ab649…` · v3f `cac8262d…` (proven, 768-wide).
-- **NEVER burn:** v3e `fbec47eb…` and v3d `f63777a9…` (leading-CR wedge); v3a/v3b (read-gate) retired.
+- **APPLY:** `patch/d150_dikon_v5i.ips` (**DiKon v5i — recommended**) to a stock dump you read
+  off your own printer. `apply_patch.py --target dikon` defaults to it, verifies the stock MD5
+  going in and both output MD5s coming out, and refuses to write on any mismatch.
+  **No prebuilt ROM images ship in this repo** — see [`docs/10-legal.md`](docs/10-legal.md).
+- **Expected results:** stock in `a258fa60ac1611b885fd32aad2dd2b58` → 32 KB
+  `03a386608973e1c686d49d1ef0439410` → 64 KB doubled `2d0d67cc221731332a82db06d4a3da2d`.
+- **NEVER burn: v5f** — it bricked real hardware (banner written into live glyph storage at
+  0x3000; see the v5g entry above). **NEVER burn v5g** — withdrawn, overran the metal-proven
+  0x2FF4 text ceiling by six bytes. Also never burn v3e `fbec47eb…` or v3d `f63777a9…`
+  (leading-CR wedge); v3a/v3b (read-gate) retired.
+- **Superseded but safe:** v5h (clean page, but five of six diagnostic rows render in one
+  font) · v5u · v5 · v4b · v4a · v3f (proven, 768-wide).
 - On a 64 KB chip, always verify **both 32 KB halves are identical** — a half-select fault runs
   stock-looking code with mod vectors = the "eats the job silently" phantom.
