@@ -52,7 +52,6 @@ Prefer a GUI, or no Python? See the full cross-platform **[Patching Guide](docs/
 | Path | What |
 |---|---|
 | [`patch/`](patch/) | The IPS patches (RND2 bytes only), `apply_patch.py`, and `MD5SUMS.txt` — **the recommended distribution form** |
-| [`firmware/`](firmware/) | Prebuilt burn images (contain Kodak code — see legal) |
 | [`docs/`](docs/) | Full hardware / firmware / build / driver / patching documentation |
 | [`tools/`](tools/) | The self-contained Python builders and small bench `.prn` jobs |
 | [`CHANGELOG.md`](CHANGELOG.md) | The milestone & bug narrative, M1 → v5i (DiKon) |
@@ -80,10 +79,10 @@ Prefer a GUI, or no Python? See the full cross-platform **[Patching Guide](docs/
   These contain **only RND2 Labs' own bytes** — no Kodak code. (**v5f is WITHDRAWN** —
   its banner overwrote 0x3000–0x3018, live resident-font glyph cells on real hardware,
   and bricked the printer; see CHANGELOG.)
-- **Prebuilt firmware** ([`firmware/`](firmware/)): `d150_dikon_v5i_64K_W27C512.bin`
-  (**recommended burn**) and `d150_m7v5_64K_W27C512.bin`, plus the 32 KB
-  `d150_dikon_v5i_32K.bin` / `d150_m7v5_32K.bin` (27C256) images. These are the **full assembled images** and are therefore derivative of
-  Kodak's firmware — see legal note below and [`firmware/README.md`](firmware/README.md).
+- **No prebuilt firmware images.** The `firmware/` directory has been **removed** — a fully
+  assembled image is a derivative of Eastman Kodak Company's copyrighted firmware, so this
+  repo does not distribute one. **Apply the patch to your own dump instead**; it produces a
+  byte-identical result, and the expected output MD5s are in the reference below.
 
 ### MD5 reference
 
@@ -118,12 +117,12 @@ shared:
 - **You must supply your own legally-obtained Diconix 150 ROM dump.** Read it from a printer
   you own with any EPROM programmer. The patch modifies firmware for hardware you own; it does
   not contain and cannot reconstruct Kodak's ROM on its own.
-- **The prebuilt `firmware/*.bin` files are the _full assembled image_** and are therefore a
-  **derivative of Eastman Kodak Company's copyrighted firmware**. They are provided for
-  convenience only. RND2 Labs' added code is a small fraction (~6.3%) of the image, but the
-  combined image is still overwhelmingly Kodak's — **redistributing the full image is your
-  legal responsibility, not something RND2 Labs grants or advises on.** The **patch is the
-  recommended distribution form.**
+- **A fully assembled image is a derivative of Eastman Kodak Company's copyrighted
+  firmware.** RND2 Labs' added code is a small fraction (~6.2%) of the image; the rest is
+  Kodak's. That is why no built image ships in this repo and why the `firmware/` directory
+  was **removed**. **The patch is the distribution form.** If you assemble an image yourself
+  and choose to redistribute it, that is your legal responsibility, not something RND2 Labs
+  grants or advises on.
 
 This is a statement of facts, not legal advice. The reasoning is laid out in
 [`docs/10-legal.md`](docs/10-legal.md).
